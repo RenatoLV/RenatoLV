@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="assets/escritorio.gif" width="100%" alt="Escritorio retro animado con portadas de discos de fondo: Renato Alvarez en letras de fuego, un reproductor y una alerta de planilla manual que se automatiza">
+  <a href="https://renatolv.github.io/RenatoLV/"><img src="assets/escritorio.gif" width="100%" alt="Escritorio retro animado con portadas de discos de fondo: Renato Alvarez en letras de fuego, un reproductor y una alerta de planilla manual que se automatiza"></a>
+  <br><sub>Haz clic en la imagen para entrar al escritorio interactivo</sub>
 </p>
 
 <p align="center">
