@@ -42,49 +42,49 @@ Presiona un artista para poner el disco. Las portadas son dibujos propios, inspi
 <summary><picture><img src="assets/boton-salad.png" width="320" alt="Reproducir Mac DeMarco"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/search/Mac%20DeMarco%20Salad%20Days"><img src="assets/pista-salad.gif" width="560" alt="Ahora suena: Mac DeMarco, Salad Days. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/2sij95QgjmgrhNv33achzn"><img src="assets/pista-salad.gif" width="560" alt="Ahora suena: Mac DeMarco, Salad Days. Abrir en Spotify"></a>
 
 </details>
 <details>
 <summary><picture><img src="assets/boton-fuego.png" width="320" alt="Reproducir The Strokes"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/search/The%20Strokes%20Room%20On%20Fire"><img src="assets/pista-fuego.gif" width="560" alt="Ahora suena: The Strokes, Room On Fire. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/3HFbH1loOUbqCyPsLuHLLh"><img src="assets/pista-fuego.gif" width="560" alt="Ahora suena: The Strokes, Room On Fire. Abrir en Spotify"></a>
 
 </details>
 <details>
 <summary><picture><img src="assets/boton-submarino.png" width="320" alt="Reproducir The Marías"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/search/The%20Mar%C3%ADas%20Submarine"><img src="assets/pista-submarino.gif" width="560" alt="Ahora suena: The Marías, Submarine. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG"><img src="assets/pista-submarino.gif" width="560" alt="Ahora suena: The Marías, Submarine. Abrir en Spotify"></a>
 
 </details>
 <details>
 <summary><picture><img src="assets/boton-luna.png" width="320" alt="Reproducir Kali Uchis"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/search/Kali%20Uchis%20Red%20Moon%20In%20Venus"><img src="assets/pista-luna.gif" width="560" alt="Ahora suena: Kali Uchis, Red Moon In Venus. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/5OZ44LaqZbpP3m9B3oT8br"><img src="assets/pista-luna.gif" width="560" alt="Ahora suena: Kali Uchis, Red Moon In Venus. Abrir en Spotify"></a>
 
 </details>
 <details>
 <summary><picture><img src="assets/boton-salida.png" width="320" alt="Reproducir TV Girl"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/search/TV%20Girl%20French%20Exit"><img src="assets/pista-salida.gif" width="560" alt="Ahora suena: TV Girl, French Exit. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/6WrxgVbi9Q96gV8tZMq3FH"><img src="assets/pista-salida.gif" width="560" alt="Ahora suena: TV Girl, French Exit. Abrir en Spotify"></a>
 
 </details>
 <details>
 <summary><picture><img src="assets/boton-gemelos.png" width="320" alt="Reproducir Steve Lacy"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/search/Steve%20Lacy%20Gemini%20Rights"><img src="assets/pista-gemelos.gif" width="560" alt="Ahora suena: Steve Lacy, Gemini Rights. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/3Ks0eeH0GWpY4AU20D5HPD"><img src="assets/pista-gemelos.gif" width="560" alt="Ahora suena: Steve Lacy, Gemini Rights. Abrir en Spotify"></a>
 
 </details>
 <details>
 <summary><picture><img src="assets/boton-celular.png" width="320" alt="Reproducir PinkPantheress"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/search/PinkPantheress%20to%20hell%20with%20it"><img src="assets/pista-celular.gif" width="560" alt="Ahora suena: PinkPantheress, to hell with it. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/65YAjLCn7Jp33nJpOxIPMe"><img src="assets/pista-celular.gif" width="560" alt="Ahora suena: PinkPantheress, to hell with it. Abrir en Spotify"></a>
 
 </details>
 
