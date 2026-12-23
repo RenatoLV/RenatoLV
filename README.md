@@ -34,26 +34,59 @@ Desarrollo herramientas internas que reemplazan planillas, papeles y pasos manua
 
 ## Discoteca
 
-<p align="center">
-  <a href="https://open.spotify.com/album/2sij95QgjmgrhNv33achzn"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ec6e9c13eeed14eedbd5f7c9" width="23%" alt="Salad Days, de Mac DeMarco. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/3HFbH1loOUbqCyPsLuHLLh"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020f35726025e0f025da4c688f" width="23%" alt="Room On Fire, de The Strokes. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028aa339341a0b0c813909c831" width="23%" alt="Submarine, de The Marías. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/5OZ44LaqZbpP3m9B3oT8br"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3d0be8859fc9b97c2a8a43e" width="23%" alt="Red Moon In Venus, de Kali Uchis. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/6WrxgVbi9Q96gV8tZMq3FH"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023cfca71bb96dacbb1c0fb2bf" width="23%" alt="French Exit, de TV Girl. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/3Ks0eeH0GWpY4AU20D5HPD"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026938311000a0e494a26986e5" width="23%" alt="Gemini Rights, de Steve Lacy. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/65YAjLCn7Jp33nJpOxIPMe"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020348d174bc1253a02bcb4ca2" width="23%" alt="to hell with it, de PinkPantheress. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/4NNq2vwTapv4fSJcrZbPH7"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f1b21f21b13ff2d3e891f6b" width="23%" alt="This Old Dog, de Mac DeMarco. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3f1ba3de4659708c25d0f39" width="23%" alt="The New Abnormal, de The Strokes. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/392p3shh2jkxUxY2VHvlH8"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027aede4855f6d0d738012e2e5" width="23%" alt="channel ORANGE, de Frank Ocean. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/2dIGnmEIy1WZIcZCFSj6i8"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02661d019f34569f79eae9e985" width="23%" alt="Plastic Beach, de Gorillaz. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/6cI1XoZsOhkyrCwtuI70CN"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0246b017e0c96e4186e82df085" width="23%" alt="The Smiths, de The Smiths. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/5wtE5aLX5r7jOosmPhJhhk"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02175c577a61aa13d4fb4b6534" width="23%" alt="Swimming, de Mac Miller. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/1Lhv9Fe2KRk0NW3I14HsVY"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e4808df0cc63188f7a1dc2d2" width="23%" alt="USB, de Fred again... Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/2k8KgmDp9oHrmu0MIj4XDE"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0213f2466b83507515291acce4" width="23%" alt="Is This It, de The Strokes. Abrir en Spotify"></a>
-  <a href="https://open.spotify.com/album/5XX1xVOP61GDQCGaZMLjhO"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020924b9c6232d2348d4efa0dc" width="23%" alt="Superclean, Vol. I, de The Marías. Abrir en Spotify"></a>
-</p>
+<table>
+  <tr><th colspan="4" align="left">♫ REPRODUCTOR.EXE</th></tr>
+  <tr>
+    <td width="72"><a href="https://open.spotify.com/album/2sij95QgjmgrhNv33achzn"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ec6e9c13eeed14eedbd5f7c9" width="56" alt="Portada de Salad Days"></a></td>
+    <td><a href="https://open.spotify.com/album/2sij95QgjmgrhNv33achzn"><b>Salad Days</b></a><br><sub>Mac DeMarco · Salad Days</sub></td>
+    <td width="72"><a href="https://open.spotify.com/album/3HFbH1loOUbqCyPsLuHLLh"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020f35726025e0f025da4c688f" width="56" alt="Portada de Room On Fire"></a></td>
+    <td><a href="https://open.spotify.com/album/3HFbH1loOUbqCyPsLuHLLh"><b>Reptilia</b></a><br><sub>The Strokes · Room On Fire</sub></td>
+  </tr>
+  <tr>
+    <td width="72"><a href="https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028aa339341a0b0c813909c831" width="56" alt="Portada de Submarine"></a></td>
+    <td><a href="https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG"><b>Paranoia</b></a><br><sub>The Marías · Submarine</sub></td>
+    <td width="72"><a href="https://open.spotify.com/album/5OZ44LaqZbpP3m9B3oT8br"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3d0be8859fc9b97c2a8a43e" width="56" alt="Portada de Red Moon In Venus"></a></td>
+    <td><a href="https://open.spotify.com/album/5OZ44LaqZbpP3m9B3oT8br"><b>Hasta Cuando</b></a><br><sub>Kali Uchis · Red Moon In Venus</sub></td>
+  </tr>
+  <tr>
+    <td width="72"><a href="https://open.spotify.com/album/6WrxgVbi9Q96gV8tZMq3FH"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023cfca71bb96dacbb1c0fb2bf" width="56" alt="Portada de French Exit"></a></td>
+    <td><a href="https://open.spotify.com/album/6WrxgVbi9Q96gV8tZMq3FH"><b>Daughter of a Cop</b></a><br><sub>TV Girl · French Exit</sub></td>
+    <td width="72"><a href="https://open.spotify.com/album/3Ks0eeH0GWpY4AU20D5HPD"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026938311000a0e494a26986e5" width="56" alt="Portada de Gemini Rights"></a></td>
+    <td><a href="https://open.spotify.com/album/3Ks0eeH0GWpY4AU20D5HPD"><b>Helmet</b></a><br><sub>Steve Lacy · Gemini Rights</sub></td>
+  </tr>
+  <tr>
+    <td width="72"><a href="https://open.spotify.com/album/65YAjLCn7Jp33nJpOxIPMe"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020348d174bc1253a02bcb4ca2" width="56" alt="Portada de to hell with it"></a></td>
+    <td><a href="https://open.spotify.com/album/65YAjLCn7Jp33nJpOxIPMe"><b>I Must Apologise</b></a><br><sub>PinkPantheress · to hell with it</sub></td>
+    <td width="72"><a href="https://open.spotify.com/album/4NNq2vwTapv4fSJcrZbPH7"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f1b21f21b13ff2d3e891f6b" width="56" alt="Portada de This Old Dog"></a></td>
+    <td><a href="https://open.spotify.com/album/4NNq2vwTapv4fSJcrZbPH7"><b>This Old Dog</b></a><br><sub>Mac DeMarco · This Old Dog</sub></td>
+  </tr>
+  <tr>
+    <td width="72"><a href="https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3f1ba3de4659708c25d0f39" width="56" alt="Portada de The New Abnormal"></a></td>
+    <td><a href="https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN"><b>Ode To The Mets</b></a><br><sub>The Strokes · The New Abnormal</sub></td>
+    <td width="72"><a href="https://open.spotify.com/album/392p3shh2jkxUxY2VHvlH8"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027aede4855f6d0d738012e2e5" width="56" alt="Portada de channel ORANGE"></a></td>
+    <td><a href="https://open.spotify.com/album/392p3shh2jkxUxY2VHvlH8"><b>Crack Rock</b></a><br><sub>Frank Ocean · channel ORANGE</sub></td>
+  </tr>
+  <tr>
+    <td width="72"><a href="https://open.spotify.com/album/2dIGnmEIy1WZIcZCFSj6i8"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02661d019f34569f79eae9e985" width="56" alt="Portada de Plastic Beach"></a></td>
+    <td><a href="https://open.spotify.com/album/2dIGnmEIy1WZIcZCFSj6i8"><b>Broken</b></a><br><sub>Gorillaz · Plastic Beach</sub></td>
+    <td width="72"><a href="https://open.spotify.com/album/6cI1XoZsOhkyrCwtuI70CN"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0246b017e0c96e4186e82df085" width="56" alt="Portada de The Smiths"></a></td>
+    <td><a href="https://open.spotify.com/album/6cI1XoZsOhkyrCwtuI70CN"><b>I Don't Owe You Anything</b></a><br><sub>The Smiths · The Smiths</sub></td>
+  </tr>
+  <tr>
+    <td width="72"><a href="https://open.spotify.com/album/5wtE5aLX5r7jOosmPhJhhk"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02175c577a61aa13d4fb4b6534" width="56" alt="Portada de Swimming"></a></td>
+    <td><a href="https://open.spotify.com/album/5wtE5aLX5r7jOosmPhJhhk"><b>Small Worlds</b></a><br><sub>Mac Miller · Swimming</sub></td>
+    <td width="72"><a href="https://open.spotify.com/album/1Lhv9Fe2KRk0NW3I14HsVY"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e4808df0cc63188f7a1dc2d2" width="56" alt="Portada de USB"></a></td>
+    <td><a href="https://open.spotify.com/album/1Lhv9Fe2KRk0NW3I14HsVY"><b>Beto's Horns</b></a><br><sub>Fred again.. · USB</sub></td>
+  </tr>
+  <tr>
+    <td width="72"><a href="https://open.spotify.com/album/2k8KgmDp9oHrmu0MIj4XDE"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0213f2466b83507515291acce4" width="56" alt="Portada de Is This It"></a></td>
+    <td><a href="https://open.spotify.com/album/2k8KgmDp9oHrmu0MIj4XDE"><b>Soma</b></a><br><sub>The Strokes · Is This It</sub></td>
+    <td width="72"><a href="https://open.spotify.com/album/5XX1xVOP61GDQCGaZMLjhO"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020924b9c6232d2348d4efa0dc" width="56" alt="Portada de Superclean, Vol. I"></a></td>
+    <td><a href="https://open.spotify.com/album/5XX1xVOP61GDQCGaZMLjhO"><b>I Don't Know You</b></a><br><sub>The Marías · Superclean, Vol. I</sub></td>
+  </tr>
+</table>
 
-<sub>Portadas y música: Spotify</sub>
+<sub>Portadas y música: Spotify · <a href="https://renatolv.github.io/RenatoLV/">Escuchar en el escritorio interactivo</a></sub>
 
 ## Proyectos
 
