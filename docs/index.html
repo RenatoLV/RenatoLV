@@ -18,7 +18,7 @@ button.r,a.r{cursor:pointer;padding:5px 12px;text-decoration:none;display:inline
 .c{padding:12px;max-height:min(76vh,560px);overflow:auto}.c h2{font-size:18px;margin:0 0 8px;color:var(--navy)}.c p{margin:0 0 10px}.c ul{padding-left:20px;margin:0}.blanco{background:#fff}.p{padding:10px 0;border-top:1px solid #999}
 .cov{width:144px;height:144px;background:url(portadas.png) 0 0/2016px 144px;flex:none}
 #led{background:#000;color:#28d050;padding:6px 8px;margin:8px 0;white-space:nowrap;overflow:hidden}#led b{display:inline-block;animation:pasa 14s linear infinite;font-weight:400}@keyframes pasa{from{transform:translateX(380px)}to{transform:translateX(-100%)}}
-#lista{flex:1;min-width:0;font:inherit;background:#fff;padding:4px}#marco{min-height:352px;background:#000;display:grid;place-items:center}#marco{position:relative}#marco::before{content:"CARGANDO DISCO...";color:#28d050;position:absolute}#marco iframe{position:relative;border:0;width:100%;height:352px;display:block}#eq{flex:1;min-width:0;height:34px;background:#000}
+#lista{flex:1;min-width:0;font:inherit;background:#fff;padding:4px}#marco{min-height:352px;background:#000;display:grid;place-items:center}#marco{position:relative}#marco:has(iframe)::before{content:"CARGANDO DISCO...";color:#28d050;position:absolute}#marco iframe{position:relative;border:0;width:100%;height:352px;display:block}#eq{flex:1;min-width:0;height:34px;background:#000}
 .barra{height:20px;background:#fff;padding:2px;margin:10px 0}.barra i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,var(--navy) 0 9px,#fff 9px 11px)}
 #salva{position:fixed;inset:0;z-index:100000;background:#000;border:0;width:100%;height:100%;cursor:none}
 @media(max-width:560px){#tareas{display:none}#hora{margin-left:auto}#iconos{gap:4px;padding:0 4px;justify-content:space-around}#iconos button{width:84px;font-size:11px}#iconos canvas{width:36px;height:36px}}
@@ -27,7 +27,7 @@ button.r,a.r{cursor:pointer;padding:5px 12px;text-decoration:none;display:inline
 <canvas id="fondo" aria-hidden="true"></canvas>
 <header id="barra" class="r"><button class="r" id="todo" title="Minimizar o restaurar todo">♥ RENATO.EXE</button><nav id="tareas"></nav><div id="hora" class="r h"></div></header>
 <main id="iconos" aria-label="Escritorio"></main>
-<script src="discos.js"></script><script>
+<script src="discos.js?v=2"></script><script>
 const $=(q,e=document)=>e.querySelector(q),calma=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const hoja=new Image();hoja.src='portadas.png';
 /* ventanas */
