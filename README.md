@@ -26,6 +26,10 @@ Desarrollo herramientas internas que reemplazan planillas, papeles y pasos manua
 <br clear="right">
 
 <p align="center">
+  <a href="https://portafolio-7b7f9.firebaseapp.com/"><img src="assets/pagina.gif" width="100%" alt="Página personal al estilo de la web de los 90: radio, parlantes, dinosaurio, guitarra girando y un botón para entrar a mi portafolio"></a>
+</p>
+
+<p align="center">
   <img src="assets/cinta.gif" width="100%" alt="Automatización, datos, interfaces y garage rock">
 </p>
 
@@ -62,6 +66,10 @@ Desarrollo herramientas internas que reemplazan planillas, papeles y pasos manua
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://github.com/RenatoLV?tab=repositories"><img src="assets/banner-repos.gif" width="100%" alt="Discos girando entre llamas: ver todos mis repositorios"></a>
+</p>
+
 ## Stack
 
 | | |
@@ -81,5 +89,13 @@ Desarrollo herramientas internas que reemplazan planillas, papeles y pasos manua
 </p>
 
 <p align="center">
+  <a href="mailto:renatoalvarez1137@gmail.com"><img src="assets/contacto.gif" width="100%" alt="¿Hablamos? Escríbeme un correo"></a>
+</p>
+
+<p align="center">
   <img src="assets/btn-resolucion.gif" width="176" alt="Mejor visto a las 12:51">
+</p>
+
+<p align="center">
+  <sub>Caballo al galope: <a href="https://commons.wikimedia.org/wiki/File:Muybridge_race_horse_animated.gif">Eadweard Muybridge</a>, dominio público.</sub>
 </p>
