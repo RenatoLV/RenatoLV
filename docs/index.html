@@ -4,7 +4,7 @@
 <style>
 :root{--teal:#0b7a75;--gris:#c3c3c3;--navy:#1b1464;--amar:#ffd21f;--rojo:#e0301e}
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:var(--teal);font:14px/1.45 "Lucida Console","DejaVu Sans Mono",Menlo,monospace;color:#111}
-button,a{font:inherit;color:inherit}img,.cov,canvas{image-rendering:pixelated}
+button,a{font:inherit;color:inherit}#iconos canvas,#eq{image-rendering:pixelated}
 #fondo{position:fixed;inset:0;width:100%;height:100%}
 .r{border:2px solid;border-color:#fff #555 #555 #fff;background:var(--gris)}.r:active,.h{border-color:#555 #fff #fff #555}
 button.r,a.r{cursor:pointer;padding:5px 12px;text-decoration:none;display:inline-block}
@@ -16,7 +16,6 @@ button.r,a.r{cursor:pointer;padding:5px 12px;text-decoration:none;display:inline
 .t{display:flex;align-items:center;background:#6b6b85;color:#fff;font-weight:700;padding:3px 3px 3px 8px;cursor:move;touch-action:none;user-select:none}.v.act .t{background:var(--c,var(--navy))}.t span{flex:1;overflow:hidden;white-space:nowrap}.t button{width:28px;height:24px;padding:0;color:#111;font-weight:700}
 .m{display:flex;flex-wrap:wrap}.m button{background:none;border:0;padding:6px 9px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}.m button[aria-current]{background:var(--navy);color:#fff}
 .c{padding:12px;max-height:min(76vh,560px);overflow:auto}.c h2{font-size:18px;margin:0 0 8px;color:var(--navy)}.c p{margin:0 0 10px}.c ul{padding-left:20px;margin:0}.blanco{background:#fff}.p{padding:10px 0;border-top:1px solid #999}
-.cov{width:144px;height:144px;background:url(portadas.png) 0 0/2016px 144px;flex:none}
 #led{background:#000;color:#28d050;padding:6px 8px;margin:8px 0;white-space:nowrap;overflow:hidden}#led b{display:inline-block;animation:pasa 14s linear infinite;font-weight:400}@keyframes pasa{from{transform:translateX(380px)}to{transform:translateX(-100%)}}
 #lista{flex:1;min-width:0;font:inherit;background:#fff;padding:4px}.vit{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px}.vit div{display:flex;flex-direction:column;gap:5px}.vit a{flex:1;font-size:12px}.vit img{display:block;width:100%;height:auto;image-rendering:auto;margin-bottom:4px}.vit button{padding:2px}#marco{min-height:352px;background:#000;display:grid;place-items:center}#marco{position:relative}#marco:has(iframe)::before{content:"CARGANDO DISCO...";color:#28d050;position:absolute}#marco iframe{position:relative;border:0;width:100%;height:352px;display:block}#eq{flex:1;min-width:0;height:34px;background:#000}
 .barra{height:20px;background:#fff;padding:2px;margin:10px 0}.barra i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,var(--navy) 0 9px,#fff 9px 11px)}
@@ -27,9 +26,12 @@ button.r,a.r{cursor:pointer;padding:5px 12px;text-decoration:none;display:inline
 <canvas id="fondo" aria-hidden="true"></canvas>
 <header id="barra" class="r"><button class="r" id="todo" title="Minimizar o restaurar todo">♥ RENATO.EXE</button><nav id="tareas"></nav><div id="hora" class="r h"></div></header>
 <main id="iconos" aria-label="Escritorio"></main>
-<script src="discos.js?v=3"></script><script>
+<script src="discos.js?v=4"></script><script>
 const $=(q,e=document)=>e.querySelector(q),calma=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const hoja=new Image();hoja.src='portadas.png';const DIB=14;/* dibujos propios en la hoja */
+
+/* portadas oficiales: las entrega Spotify, no se guardan aquí */
+DISCOS.forEach(D=>D.m=fetch('https://open.spotify.com/oembed?url=https://open.spotify.com/album/'+D.s).then(q=>q.json()).then(q=>new Promise((ok,no)=>{const m=new Image();m.onload=()=>{D.img=m;ok(m)};m.onerror=no;m.src=q.thumbnail_url})).catch(()=>null));
+const pon=(g,i,x,y,s)=>{const m=DISCOS[i].img;if(m){const e=s/Math.max(m.naturalWidth,m.naturalHeight),w=m.naturalWidth*e,h=m.naturalHeight*e;g.drawImage(m,x+(s-w)/2,y+(s-h)/2,w,h)}};
 /* ventanas */
 let z=10,n=0;const V={};
 function frente(v){document.querySelectorAll('.v').forEach(e=>e.classList.remove('act'));v.classList.add('act');v.style.zIndex=++z;v.hidden=false}
@@ -46,7 +48,7 @@ addEventListener('keydown',e=>{if(e.key=='Escape'&&!$('#salva')){const k=Object.
 $('#todo').onclick=()=>{const L=Object.values(V),ab=L.some(v=>!v.hidden);L.forEach(v=>v.hidden=ab);tareas()};
 /* sitio con pestañas */
 const G='https://github.com/RenatoLV/',PAG={
-Inicio:`<h2>Renato Alvarez</h2><p>Analista Programador en Coquimbo, Chile. Desarrollo herramientas internas que reemplazan planillas, papeles y pasos manuales.</p><p>Arrastra las ventanas, dale play a un disco y, por favor, no abras la planilla del escritorio.</p><a class="r" href="https://portafolio-7b7f9.firebaseapp.com/" target="_blank" rel="noopener">Ver portafolio</a>`,
+Inicio:`<h2>Renato Alvarez</h2><p>Analista Programador en Coquimbo, Chile. Desarrollo herramientas internas que reemplazan planillas, papeles y pasos manuales.</p><p>Arrastra las ventanas, haz clic en una portada del fondo y, por favor, no abras la planilla del escritorio.</p><a class="r" href="https://portafolio-7b7f9.firebaseapp.com/" target="_blank" rel="noopener">Ver portafolio</a>`,
 Proyectos:[['Lector de Boletas SII','LecturaBoletasHonorariosSII','Extrae y valida boletas de honorarios por lotes, con OCR local.'],['Informes Mensuales','InformesMensuales','Genera informes de honorarios y registra su entrega.'],['NexaFlow','EPE3-IPCHILE-ING','Predice la demanda diaria por ruta, con datos sintéticos.'],['Consultas Médicas Remotas','epe3-mobile','App Android con videoconsulta e historial clínico.']].map(p=>`<div class="p"><a href="${G+p[1]}" target="_blank" rel="noopener"><b>${p[0]}</b></a><br>${p[2]}</div>`).join(''),
 Stack:`<ul><li><b>Automatización:</b> Apps Script, Google Workspace, Firebase</li><li><b>Datos:</b> Python, Pandas, SQL Server, Power BI</li><li><b>Interfaces:</b> JavaScript, TypeScript, React, Tailwind CSS</li><li><b>También:</b> Kotlin, Java, C# / .NET, Git</li></ul>`,
 Contacto:`<h2>¿Hablamos?</h2><p><a class="r" href="mailto:renatoalvarez1137@gmail.com">Escribir un correo</a></p><p><a class="r" href="https://www.linkedin.com/in/renato-alonso-alvarez-dinamarca-b6bb33223/" target="_blank" rel="noopener">LinkedIn</a></p><a class="r" href="${G}" target="_blank" rel="noopener">GitHub</a>`};
@@ -59,7 +61,7 @@ function parar(){clearInterval(reloj);son=false;pinta()}
 function play(){ac??=new(window.AudioContext||webkitAudioContext)();ac.resume();clearInterval(reloj);son=true;reloj=setInterval(tic,130+act%5*14);pinta()}
 function disco(i){act=(i+DISCOS.length)%DISCOS.length;paso=0;son?play():pinta()}
 function pinta(){const v=V.rep;if(!v)return;const D=DISCOS[act],m=$('#marco',v);
- if(m.dataset.i!=act){m.dataset.i=act;m.textContent='';if(D.s){const f=document.createElement('iframe');f.src='https://open.spotify.com/embed/album/'+D.s;f.title=`Spotify: ${D.a} - ${D.d}`;f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';m.append(f)}else{const c=document.createElement('div');c.className='cov';c.style.backgroundPositionX=-144*act+'px';m.append(c)}}
+ if(m.dataset.i!=act){m.dataset.i=act;m.textContent='';const f=document.createElement('iframe');f.src='https://open.spotify.com/embed/album/'+D.s;f.title=`Spotify: ${D.a} - ${D.d}`;f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';m.append(f)}
  $('#led b',v).textContent=`${D.a} - ${D.d} *** ${D.t.join(' *** ')}`;$('#pl',v).textContent=son?'Parar 8 bits':'Versión 8 bits';$('#sp',v).href=D.s?'https://open.spotify.com/album/'+D.s:'https://open.spotify.com/search/'+encodeURIComponent(D.a+' '+D.d);$('#lista',v).value=act}
 function reproductor(){const nuevo=!V.rep,v=ventana('rep','REPRODUCTOR.EXE',`<div style="display:flex;gap:4px"><button class="r" id="an" aria-label="Disco anterior">«</button><select id="lista" class="r h" aria-label="Elegir disco"></select><button class="r" id="si" aria-label="Disco siguiente">»</button></div><div id="led"><b></b></div><div id="marco"></div><div style="display:flex;gap:4px;margin-top:8px;align-items:stretch"><button class="r" id="pl"></button><canvas id="eq" width="60" height="28"></canvas><a class="r" id="sp" target="_blank" rel="noopener">Abrir en Spotify</a></div>`,{c:'#7b1f8a',w:430,x:innerWidth*.56,y:44});
  if(nuevo){$('#an',v).onclick=()=>disco(act-1);$('#si',v).onclick=()=>disco(act+1);$('#pl',v).onclick=()=>son?parar():play();const l=$('#lista',v);DISCOS.forEach((D,i)=>l.add(new Option(`${D.a} - ${D.d}`,i)));l.onchange=()=>disco(+l.value)}pinta()}
@@ -68,7 +70,7 @@ addEventListener('blur',()=>setTimeout(()=>{if(V.rep&&V.rep.contains(document.ac
 /* vitrina: portadas oficiales servidas por Spotify, cada una enlaza a su disco */
 function vitrina(){const nueva=!V.vit,v=ventana('vit','DISCOTECA.EXE','<div class="vit"></div><p style="margin:10px 0 0">Portadas y música: Spotify</p>',{c:'#0a14b9',w:560,x:innerWidth*.12,y:60});if(!nueva)return;
  DISCOS.forEach((D,i)=>{const e=document.createElement('div'),a=document.createElement('a'),b=document.createElement('button');a.href='https://open.spotify.com/album/'+D.s;a.target='_blank';a.rel='noopener';a.textContent=D.d;b.className='r';b.textContent='Poner';b.setAttribute('aria-label','Poner '+D.d);b.onclick=()=>{reproductor();disco(i)};e.append(a,b);$('.vit',v).append(e);
- fetch('https://open.spotify.com/oembed?url='+encodeURIComponent(a.href)).then(q=>q.json()).then(q=>{const m=new Image();m.src=q.thumbnail_url;m.alt=`Portada de ${D.d}, ${D.a}`;a.prepend(m)}).catch(()=>{})})}
+ D.m.then(o=>{if(!o)return;const m=o.cloneNode();m.alt=`Portada de ${D.d}, ${D.a}`;a.prepend(m)})})}
 /* alertas */
 function alerta(){const v=ventana('ale','ALERTA!!!',`<p><b>Planilla manual detectada.</b><br>Alguien copia y pega a mano.</p><button class="r">Automatizar</button>`,{c:'var(--rojo)',w:340});
  $('.c button',v).onclick=()=>{$('.c',v).innerHTML='<p>Automatizando...</p><div class="barra r h"><i></i></div>';let p=0;const r=setInterval(()=>{p+=5;const i=$('.barra i',v);if(!i)return clearInterval(r);i.style.width=p+'%';if(p>=100){clearInterval(r);v.style.setProperty('--c','#117a2b');$('.t span',v).textContent='TODO EN ORDEN';$('.c',v).innerHTML='<p><b>Proceso automatizado.</b><br>Ya puedes irte a la casa.</p><button class="r">Aceptar</button>';$('.c button',v).onclick=()=>cerrar('ale')}},90)}}
@@ -76,14 +78,16 @@ const POP=[['FELICIDADES!!!','Eres el visitante 1251. Tu premio: cero planillas.
 let olas=0;function planilla(){const o=olas++;POP.forEach((p,i)=>setTimeout(()=>{const k='pop'+o+'_'+i,v=ventana(k,p[0],`<p></p><button class="r">Aceptar</button>`,{pop:1,w:270,c:['#c4168c','#0a14b9','#e0301e','#117a2b'][i%4],x:20+Math.random()*(innerWidth-300),y:50+Math.random()*(innerHeight-260)});$('p',v).textContent=p[1];$('.c button',v).onclick=()=>cerrar(k)},i*170));
  setTimeout(()=>{const v=ventana('fin','ANTIVIRUS',`<p>Avalancha de ventanas detectada.</p><button class="r">Automatizar el cierre</button>`,{c:'#117a2b',w:310,x:innerWidth/2-155,y:innerHeight/2-70});$('.c button',v).onclick=()=>{cerrar('fin');Object.keys(V).filter(k=>V[k].dataset.pop).forEach((k,i)=>setTimeout(()=>cerrar(k),i*90))}},POP.length*170+250)}
 /* salvapantallas */
-function salva(){const c=document.createElement('canvas');c.id='salva';c.tabIndex=0;c.setAttribute('aria-label','Salvapantallas: presiona una tecla para salir');document.body.append(c);c.focus();const g=c.getContext('2d');let vivo=true;const L=[...Array(26)].map((_,i)=>({i:i%DIB,x:Math.random()*2-1,y:Math.random()*2-1,z:Math.random()}));let a=performance.now();
+function salva(){const c=document.createElement('canvas');c.id='salva';c.tabIndex=0;c.setAttribute('aria-label','Salvapantallas: presiona una tecla para salir');document.body.append(c);c.focus();const g=c.getContext('2d');let vivo=true;const L=[...Array(26)].map((_,i)=>({i:i%DISCOS.length,x:Math.random()*2-1,y:Math.random()*2-1,z:Math.random()}));let a=performance.now();
  const fin=()=>{vivo=false;setTimeout(()=>c.remove());removeEventListener('keydown',fin)};setTimeout(()=>{c.onclick=fin;addEventListener('keydown',fin)},250);
- (function f(t){if(!vivo)return;const d=calma?0:(t-a)/5200;a=t;c.width=innerWidth;c.height=innerHeight;g.imageSmoothingEnabled=false;L.forEach(o=>{o.z-=d;if(o.z<=.02){o.z=1;o.x=Math.random()*2-1;o.y=Math.random()*2-1}});L.sort((p,q)=>q.z-p.z).forEach(o=>{const s=26/o.z;g.globalAlpha=Math.min(1,(1-o.z)*2.5);g.drawImage(hoja,o.i*48,0,48,48,c.width/2+o.x*c.width*.35/o.z-s/2,c.height/2+o.y*c.height*.35/o.z-s/2,s,s)});requestAnimationFrame(f)})(a)}
-/* fondo: portadas que circulan y una lancha que remolca un CD */
+ (function f(t){if(!vivo)return;const d=calma?0:(t-a)/5200;a=t;c.width=innerWidth;c.height=innerHeight;L.forEach(o=>{o.z-=d;if(o.z<=.02){o.z=1;o.x=Math.random()*2-1;o.y=Math.random()*2-1}});L.sort((p,q)=>q.z-p.z).forEach(o=>{const s=30/o.z;g.globalAlpha=Math.min(1,(1-o.z)*2.5);pon(g,o.i,c.width/2+o.x*c.width*.35/o.z-s/2,c.height/2+o.y*c.height*.35/o.z-s/2,s)});requestAnimationFrame(f)})(a)}
+/* fondo: portadas que circulan (al tocar una se pone ese disco) y una lancha que remolca un CD */
+let pos=[];
 const F=$('#fondo'),g=F.getContext('2d');
+F.onclick=e=>{if(e.clientY>innerHeight-190)return;const q=pos.find(([i,x,y])=>e.clientX>=x&&e.clientX<x+116&&e.clientY>=y&&e.clientY<y+116);if(q){reproductor();disco(q[0])}};
 function lancha(x,y,t){g.save();g.translate(Math.round(x),Math.round(y+Math.sin(t/420)*3));g.fillStyle='#fff';g.beginPath();g.moveTo(0,0);g.lineTo(92,0);g.lineTo(78,24);g.lineTo(16,24);g.fill();g.fillRect(48,-26,24,26);g.fillRect(28,-54,3,54);g.beginPath();g.moveTo(31,-54);g.lineTo(46,-46);g.lineTo(31,-38);g.fill();g.fillStyle='#0b7a75';g.fillRect(53,-20,14,10);g.strokeStyle='#fff';g.lineWidth=2;g.beginPath();g.moveTo(92,4);g.quadraticCurveTo(122,16,152,0);g.stroke();
  g.translate(196,-18);g.fillStyle='#fff';g.beginPath();g.arc(0,0,46,0,7);g.fill();g.rotate(calma?0:-t/900);['#ff4fa0','#ffd21f','#28d050','#33c3f0'].forEach((c,i)=>{for(const b of[0,Math.PI]){g.fillStyle=c;g.beginPath();g.moveTo(0,0);g.arc(0,0,43,b+i*.22,b+(i+1)*.22);g.fill()}});g.fillStyle='#0b7a75';g.beginPath();g.arc(0,0,9,0,7);g.fill();g.restore()}
-function fondo(t){const W=F.width=innerWidth,H=F.height=innerHeight,k=calma?0:t;g.imageSmoothingEnabled=false;const P=112,R=Math.ceil(H/P)+2,m=DIB;g.globalAlpha=.34;for(let c=0;c*P<W;c++){const alto=P*m,off=((c%2?-1:1)*k/38%alto+alto)%alto,i0=Math.floor(off/P);for(let r=0;r<=R;r++)g.drawImage(hoja,((i0+r+c*5)%m)*48,0,48,48,c*P+8,r*P-off%P,96,96)}g.globalAlpha=1;
+function fondo(t){const W=F.width=innerWidth,H=F.height=innerHeight,k=calma?0:t;const P=132,R=Math.ceil(H/P)+2,m=DISCOS.length;pos=[];for(let c=0;c*P<W;c++){const alto=P*m,off=((c%2?-1:1)*k/38%alto+alto)%alto,i0=Math.floor(off/P);for(let r=0;r<=R;r++){const i=(i0+r+c*5)%m,x=c*P+8,y=r*P-off%P;pon(g,i,x,y,116);pos.push([i,x,y])}}
  const y=H-190;g.fillStyle='#0b7a75';g.fillRect(0,y,W,190);g.fillStyle='#fff';g.fillRect(0,y,W,2);for(let i=0;i<W/90+2;i++)g.fillRect((i*90-k/30%90),y+34+(i*37)%30,26,2);lancha(W-(k/16)%(W+330)+20,y-6,t);
  const e=$('#eq');if(e){const q=e.getContext('2d');q.clearRect(0,0,60,28);for(let i=0;i<12;i++){const h=son?1+Math.floor(6*Math.abs(Math.sin(t/190*(1+i%3*.4)+i*1.8))):1;for(let j=0;j<h;j++){q.fillStyle=j>5?'#e0301e':j>3?'#ffd21f':'#28d050';q.fillRect(i*5,25-j*4,4,3)}}}
  requestAnimationFrame(fondo)}

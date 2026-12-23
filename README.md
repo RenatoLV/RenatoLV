@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://renatolv.github.io/RenatoLV/"><img src="assets/escritorio.gif" width="100%" alt="Escritorio retro animado con portadas de discos de fondo: Renato Alvarez en letras de fuego, un reproductor y una alerta de planilla manual que se automatiza"></a>
+  <a href="https://renatolv.github.io/RenatoLV/"><img src="assets/escritorio.gif" width="100%" alt="Escritorio retro animado con una lancha que remolca un CD por el mar: Renato Alvarez en letras de fuego, un reproductor y una alerta de planilla manual que se automatiza"></a>
   <br><sub>Haz clic en la imagen para entrar al escritorio interactivo</sub>
 </p>
 
@@ -51,116 +51,7 @@ Desarrollo herramientas internas que reemplazan planillas, papeles y pasos manua
   <a href="https://open.spotify.com/album/5XX1xVOP61GDQCGaZMLjhO"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020924b9c6232d2348d4efa0dc" width="23%" alt="Superclean, Vol. I, de The Marías. Abrir en Spotify"></a>
 </p>
 
-Lo que más escucho. Haz clic en una portada para abrir el disco, o presiona un artista para ver mis canciones.
-
-<details>
-<summary><picture><img src="assets/boton-salad.png" width="320" alt="Ver canciones de Mac DeMarco"></picture></summary>
-<br>
-
-<a href="https://open.spotify.com/album/2sij95QgjmgrhNv33achzn"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ec6e9c13eeed14eedbd5f7c9" width="150" alt="Salad Days, de Mac DeMarco. Abrir en Spotify"></a>
-
-**Salad Days:** Salad Days, Treat Her Better, Chamber Of Reflection
-
-<a href="https://open.spotify.com/album/4NNq2vwTapv4fSJcrZbPH7"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f1b21f21b13ff2d3e891f6b" width="150" alt="This Old Dog, de Mac DeMarco. Abrir en Spotify"></a>
-
-**This Old Dog:** This Old Dog, Still Beating, Moonlight on the River
-
-</details>
-
-<details>
-<summary><picture><img src="assets/boton-fuego.png" width="320" alt="Ver canciones de The Strokes"></picture></summary>
-<br>
-
-<a href="https://open.spotify.com/album/3HFbH1loOUbqCyPsLuHLLh"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020f35726025e0f025da4c688f" width="150" alt="Room On Fire, de The Strokes. Abrir en Spotify"></a>
-
-**Room On Fire:** Reptilia, Automatic Stop, Meet Me in the Bathroom
-
-<a href="https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3f1ba3de4659708c25d0f39" width="150" alt="The New Abnormal, de The Strokes. Abrir en Spotify"></a>
-
-**The New Abnormal:** Ode To The Mets, Brooklyn Bridge To Chorus, Why Are Sundays So Depressing
-
-<a href="https://open.spotify.com/album/2k8KgmDp9oHrmu0MIj4XDE"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0213f2466b83507515291acce4" width="150" alt="Is This It, de The Strokes. Abrir en Spotify"></a>
-
-**Is This It:** Soma
-
-</details>
-
-<details>
-<summary><picture><img src="assets/boton-submarino.png" width="320" alt="Ver canciones de The Marías"></picture></summary>
-<br>
-
-<a href="https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028aa339341a0b0c813909c831" width="150" alt="Submarine, de The Marías. Abrir en Spotify"></a>
-
-**Submarine:** Paranoia, Love You Anyway, Lejos de Ti
-
-<a href="https://open.spotify.com/album/5XX1xVOP61GDQCGaZMLjhO"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020924b9c6232d2348d4efa0dc" width="150" alt="Superclean, Vol. I, de The Marías. Abrir en Spotify"></a>
-
-**Superclean, Vol. I:** I Don't Know You
-
-</details>
-
-<details>
-<summary><picture><img src="assets/boton-luna.png" width="320" alt="Ver canciones de Kali Uchis"></picture></summary>
-<br>
-
-<a href="https://open.spotify.com/album/5OZ44LaqZbpP3m9B3oT8br"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3d0be8859fc9b97c2a8a43e" width="150" alt="Red Moon In Venus, de Kali Uchis. Abrir en Spotify"></a>
-
-**Red Moon In Venus:** Hasta Cuando
-
-</details>
-
-<details>
-<summary><picture><img src="assets/boton-salida.png" width="320" alt="Ver canciones de TV Girl"></picture></summary>
-<br>
-
-<a href="https://open.spotify.com/album/6WrxgVbi9Q96gV8tZMq3FH"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023cfca71bb96dacbb1c0fb2bf" width="150" alt="French Exit, de TV Girl. Abrir en Spotify"></a>
-
-**French Exit:** Daughter of a Cop
-
-</details>
-
-<details>
-<summary><picture><img src="assets/boton-gemelos.png" width="320" alt="Ver canciones de Steve Lacy"></picture></summary>
-<br>
-
-<a href="https://open.spotify.com/album/3Ks0eeH0GWpY4AU20D5HPD"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026938311000a0e494a26986e5" width="150" alt="Gemini Rights, de Steve Lacy. Abrir en Spotify"></a>
-
-**Gemini Rights:** Helmet, Sunshine
-
-</details>
-
-<details>
-<summary><picture><img src="assets/boton-celular.png" width="320" alt="Ver canciones de PinkPantheress"></picture></summary>
-<br>
-
-<a href="https://open.spotify.com/album/65YAjLCn7Jp33nJpOxIPMe"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020348d174bc1253a02bcb4ca2" width="150" alt="to hell with it, de PinkPantheress. Abrir en Spotify"></a>
-
-**to hell with it:** I Must Apologise
-
-</details>
-
 <sub>Portadas y música: Spotify</sub>
-
-## Alertas pendientes
-
-<img src="assets/aviso-planilla.png" width="400" alt="Alerta: planilla manual detectada, alguien copia y pega a mano">
-
-<details>
-<summary><picture><img src="assets/boton-automatizar.png" width="320" alt="Automatizar"></picture></summary>
-<br>
-
-<img src="assets/aviso-listo.png" width="400" alt="Todo en orden: proceso automatizado, ya puedes irte a la casa">
-
-<details>
-<summary><picture><img src="assets/boton-spam.png" width="320" alt="No presionar"></picture></summary>
-<br>
-
-<img src="assets/aviso-ganaste.png" width="400" alt="Felicidades: eres el visitante 1251 y tu premio es cero planillas">
-
-</details>
-
-
-</details>
 
 ## Proyectos
 
