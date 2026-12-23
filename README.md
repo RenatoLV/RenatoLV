@@ -33,60 +33,113 @@ Desarrollo herramientas internas que reemplazan planillas, papeles y pasos manua
 ## Discoteca
 
 <p align="center">
-  <img src="assets/discoteca.gif" width="100%" alt="Carrusel de catorce portadas en pixel art inspiradas en los discos que más escucho">
+  <a href="https://open.spotify.com/album/2sij95QgjmgrhNv33achzn"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ec6e9c13eeed14eedbd5f7c9" width="23%" alt="Salad Days, de Mac DeMarco. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/3HFbH1loOUbqCyPsLuHLLh"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020f35726025e0f025da4c688f" width="23%" alt="Room On Fire, de The Strokes. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028aa339341a0b0c813909c831" width="23%" alt="Submarine, de The Marías. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/5OZ44LaqZbpP3m9B3oT8br"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3d0be8859fc9b97c2a8a43e" width="23%" alt="Red Moon In Venus, de Kali Uchis. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/6WrxgVbi9Q96gV8tZMq3FH"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023cfca71bb96dacbb1c0fb2bf" width="23%" alt="French Exit, de TV Girl. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/3Ks0eeH0GWpY4AU20D5HPD"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026938311000a0e494a26986e5" width="23%" alt="Gemini Rights, de Steve Lacy. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/65YAjLCn7Jp33nJpOxIPMe"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020348d174bc1253a02bcb4ca2" width="23%" alt="to hell with it, de PinkPantheress. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/4NNq2vwTapv4fSJcrZbPH7"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f1b21f21b13ff2d3e891f6b" width="23%" alt="This Old Dog, de Mac DeMarco. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3f1ba3de4659708c25d0f39" width="23%" alt="The New Abnormal, de The Strokes. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/392p3shh2jkxUxY2VHvlH8"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027aede4855f6d0d738012e2e5" width="23%" alt="channel ORANGE, de Frank Ocean. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/2dIGnmEIy1WZIcZCFSj6i8"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02661d019f34569f79eae9e985" width="23%" alt="Plastic Beach, de Gorillaz. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/6cI1XoZsOhkyrCwtuI70CN"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0246b017e0c96e4186e82df085" width="23%" alt="The Smiths, de The Smiths. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/5wtE5aLX5r7jOosmPhJhhk"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02175c577a61aa13d4fb4b6534" width="23%" alt="Swimming, de Mac Miller. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/1Lhv9Fe2KRk0NW3I14HsVY"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e4808df0cc63188f7a1dc2d2" width="23%" alt="USB, de Fred again... Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/2k8KgmDp9oHrmu0MIj4XDE"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0213f2466b83507515291acce4" width="23%" alt="Is This It, de The Strokes. Abrir en Spotify"></a>
+  <a href="https://open.spotify.com/album/5XX1xVOP61GDQCGaZMLjhO"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020924b9c6232d2348d4efa0dc" width="23%" alt="Superclean, Vol. I, de The Marías. Abrir en Spotify"></a>
 </p>
 
-Presiona un artista para poner el disco. Las portadas son dibujos propios, inspirados en cada álbum.
+Lo que más escucho. Haz clic en una portada para abrir el disco, o presiona un artista para ver mis canciones.
 
 <details>
-<summary><picture><img src="assets/boton-salad.png" width="320" alt="Reproducir Mac DeMarco"></picture></summary>
+<summary><picture><img src="assets/boton-salad.png" width="320" alt="Ver canciones de Mac DeMarco"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/album/2sij95QgjmgrhNv33achzn"><img src="assets/pista-salad.gif" width="560" alt="Ahora suena: Mac DeMarco, Salad Days. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/2sij95QgjmgrhNv33achzn"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ec6e9c13eeed14eedbd5f7c9" width="150" alt="Salad Days, de Mac DeMarco. Abrir en Spotify"></a>
+
+**Salad Days:** Salad Days, Treat Her Better, Chamber Of Reflection
+
+<a href="https://open.spotify.com/album/4NNq2vwTapv4fSJcrZbPH7"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f1b21f21b13ff2d3e891f6b" width="150" alt="This Old Dog, de Mac DeMarco. Abrir en Spotify"></a>
+
+**This Old Dog:** This Old Dog, Still Beating, Moonlight on the River
 
 </details>
+
 <details>
-<summary><picture><img src="assets/boton-fuego.png" width="320" alt="Reproducir The Strokes"></picture></summary>
+<summary><picture><img src="assets/boton-fuego.png" width="320" alt="Ver canciones de The Strokes"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/album/3HFbH1loOUbqCyPsLuHLLh"><img src="assets/pista-fuego.gif" width="560" alt="Ahora suena: The Strokes, Room On Fire. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/3HFbH1loOUbqCyPsLuHLLh"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020f35726025e0f025da4c688f" width="150" alt="Room On Fire, de The Strokes. Abrir en Spotify"></a>
+
+**Room On Fire:** Reptilia, Automatic Stop, Meet Me in the Bathroom
+
+<a href="https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3f1ba3de4659708c25d0f39" width="150" alt="The New Abnormal, de The Strokes. Abrir en Spotify"></a>
+
+**The New Abnormal:** Ode To The Mets, Brooklyn Bridge To Chorus, Why Are Sundays So Depressing
+
+<a href="https://open.spotify.com/album/2k8KgmDp9oHrmu0MIj4XDE"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0213f2466b83507515291acce4" width="150" alt="Is This It, de The Strokes. Abrir en Spotify"></a>
+
+**Is This It:** Soma
 
 </details>
+
 <details>
-<summary><picture><img src="assets/boton-submarino.png" width="320" alt="Reproducir The Marías"></picture></summary>
+<summary><picture><img src="assets/boton-submarino.png" width="320" alt="Ver canciones de The Marías"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG"><img src="assets/pista-submarino.gif" width="560" alt="Ahora suena: The Marías, Submarine. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028aa339341a0b0c813909c831" width="150" alt="Submarine, de The Marías. Abrir en Spotify"></a>
+
+**Submarine:** Paranoia, Love You Anyway, Lejos de Ti
+
+<a href="https://open.spotify.com/album/5XX1xVOP61GDQCGaZMLjhO"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020924b9c6232d2348d4efa0dc" width="150" alt="Superclean, Vol. I, de The Marías. Abrir en Spotify"></a>
+
+**Superclean, Vol. I:** I Don't Know You
 
 </details>
+
 <details>
-<summary><picture><img src="assets/boton-luna.png" width="320" alt="Reproducir Kali Uchis"></picture></summary>
+<summary><picture><img src="assets/boton-luna.png" width="320" alt="Ver canciones de Kali Uchis"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/album/5OZ44LaqZbpP3m9B3oT8br"><img src="assets/pista-luna.gif" width="560" alt="Ahora suena: Kali Uchis, Red Moon In Venus. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/5OZ44LaqZbpP3m9B3oT8br"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3d0be8859fc9b97c2a8a43e" width="150" alt="Red Moon In Venus, de Kali Uchis. Abrir en Spotify"></a>
+
+**Red Moon In Venus:** Hasta Cuando
 
 </details>
+
 <details>
-<summary><picture><img src="assets/boton-salida.png" width="320" alt="Reproducir TV Girl"></picture></summary>
+<summary><picture><img src="assets/boton-salida.png" width="320" alt="Ver canciones de TV Girl"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/album/6WrxgVbi9Q96gV8tZMq3FH"><img src="assets/pista-salida.gif" width="560" alt="Ahora suena: TV Girl, French Exit. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/6WrxgVbi9Q96gV8tZMq3FH"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023cfca71bb96dacbb1c0fb2bf" width="150" alt="French Exit, de TV Girl. Abrir en Spotify"></a>
+
+**French Exit:** Daughter of a Cop
 
 </details>
+
 <details>
-<summary><picture><img src="assets/boton-gemelos.png" width="320" alt="Reproducir Steve Lacy"></picture></summary>
+<summary><picture><img src="assets/boton-gemelos.png" width="320" alt="Ver canciones de Steve Lacy"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/album/3Ks0eeH0GWpY4AU20D5HPD"><img src="assets/pista-gemelos.gif" width="560" alt="Ahora suena: Steve Lacy, Gemini Rights. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/3Ks0eeH0GWpY4AU20D5HPD"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026938311000a0e494a26986e5" width="150" alt="Gemini Rights, de Steve Lacy. Abrir en Spotify"></a>
+
+**Gemini Rights:** Helmet, Sunshine
 
 </details>
+
 <details>
-<summary><picture><img src="assets/boton-celular.png" width="320" alt="Reproducir PinkPantheress"></picture></summary>
+<summary><picture><img src="assets/boton-celular.png" width="320" alt="Ver canciones de PinkPantheress"></picture></summary>
 <br>
 
-<a href="https://open.spotify.com/album/65YAjLCn7Jp33nJpOxIPMe"><img src="assets/pista-celular.gif" width="560" alt="Ahora suena: PinkPantheress, to hell with it. Abrir en Spotify"></a>
+<a href="https://open.spotify.com/album/65YAjLCn7Jp33nJpOxIPMe"><img src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020348d174bc1253a02bcb4ca2" width="150" alt="to hell with it, de PinkPantheress. Abrir en Spotify"></a>
+
+**to hell with it:** I Must Apologise
 
 </details>
+
+<sub>Portadas y música: Spotify</sub>
 
 ## Alertas pendientes
 
