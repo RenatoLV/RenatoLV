@@ -13,86 +13,73 @@ Vengo de Recursos Humanos en la Municipalidad de Coquimbo, donde automaticé con
 ## Proyectos
 
 <table>
-  <tr><th colspan="4" align="left">Trabajo</th></tr>
+  <tr><th colspan="3" align="left">Trabajo</th></tr>
   <tr>
-    <td><img src="assets/ico-boleta.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-boleta.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/LecturaBoletasHonorariosSII"><b>Lector de Boletas SII</b></a></td>
-    <td>Lee boletas de honorarios por lotes y las deja en Excel.</td>
-    <td><sub>Python · Flet · PaddleOCR</sub></td>
+    <td>Lee boletas de honorarios por lotes y las deja en Excel. <sub>Python · Flet · PaddleOCR</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/ico-lupa.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-lupa.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/aplicacionTransparencia"><b>Gestor de Transparencia</b></a></td>
-    <td>Lee decretos escaneados y avisa qué reportes faltan.</td>
-    <td><sub>Python · Tesseract · Pandas</sub></td>
+    <td>Lee decretos escaneados y avisa qué reportes faltan. <sub>Python · Tesseract · Pandas</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/ico-arbol.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-arbol.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/ORGANIGRAMA-MUNICIPALIDAD-DE-COQUIMBO"><b>Organigrama municipal</b></a></td>
-    <td>Convierte cinco informes de Word en un árbol navegable. <a href="https://orgama-react.firebaseapp.com/">Abrir</a></td>
-    <td><sub>React · Tailwind CSS · Vite</sub></td>
+    <td>Convierte cinco informes de Word en un árbol navegable. <a href="https://orgama-react.firebaseapp.com/">Abrir</a> <sub>React · Tailwind CSS · Vite</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/ico-multa.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-multa.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/MultadoMunicipal"><b>Multado Municipal</b></a></td>
-    <td>Prototipo para actas, permisos y casos judiciales.</td>
-    <td><sub>JavaScript · Firebase</sub></td>
+    <td>Prototipo para actas, permisos y casos judiciales. <sub>JavaScript · Firebase</sub></td>
   </tr>
-  <tr><th colspan="4" align="left">Estudio</th></tr>
+  <tr><th colspan="3" align="left">Estudio</th></tr>
   <tr>
-    <td><img src="assets/ico-grafico.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-grafico.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/EPE3-IPCHILE-ING"><b>NexaFlow</b></a></td>
-    <td>Predice la demanda diaria por ruta y la pinta en un mapa.</td>
-    <td><sub>Python · scikit-learn · FastAPI</sub></td>
+    <td>Predice la demanda diaria por ruta y la pinta en un mapa. <sub>Python · scikit-learn · FastAPI</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/ico-cruz.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-cruz.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/epe3-mobile"><b>Consultas Médicas</b></a></td>
-    <td>Videoconsulta e historial clínico en Android.</td>
-    <td><sub>Kotlin · Compose · WebRTC</sub></td>
+    <td>Videoconsulta e historial clínico en Android. <sub>Kotlin · Compose · WebRTC</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/ico-mando.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-mando.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/EPE-3-IPCHILE"><b>Tres minijuegos</b></a></td>
-    <td>Serpiente, duelo del oeste y un mundo zen para celular.</td>
-    <td><sub>React Native · Node.js · Firebase</sub></td>
+    <td>Serpiente, duelo del oeste y un mundo zen para celular. <sub>React Native · Node.js · Firebase</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/ico-naipe.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-naipe.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/Web-HTML-CSS-JAVASCRIPT"><b>Juegos web</b></a></td>
-    <td>Cachipún, adivina el número y memorice.</td>
-    <td><sub>HTML · CSS · JavaScript</sub></td>
+    <td>Cachipún, adivina el número y memorice. <sub>HTML · CSS · JavaScript</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/ico-nota.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-nota.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/ejercicios-del-javita"><b>Primeros algoritmos</b></a></td>
-    <td>Años bisiestos, promedios y tablas de multiplicar.</td>
-    <td><sub>Java</sub></td>
+    <td>Años bisiestos, promedios y tablas de multiplicar. <sub>Java</sub></td>
   </tr>
-  <tr><th colspan="4" align="left">Personal</th></tr>
+  <tr><th colspan="3" align="left">Personal</th></tr>
   <tr>
-    <td><img src="assets/ico-ventana.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-ventana.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/portafolio-demos"><b>Nueve demos</b></a></td>
-    <td>Contratos, salas en vivo, normativa y seis más, sin instalar. <a href="https://portafolio-7b7f9.web.app/#demos">Abrir</a></td>
-    <td><sub>TypeScript · React · FastAPI</sub></td>
+    <td>Contratos, salas en vivo, normativa y seis más, sin instalar. <a href="https://portafolio-7b7f9.web.app/#demos">Abrir</a> <sub>TypeScript · React · FastAPI</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/ico-mundo.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-mundo.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/PORTAFOLIO-WEB"><b>Portafolio</b></a></td>
-    <td>Casos de trabajo contados en español e inglés. <a href="https://portafolio-7b7f9.firebaseapp.com/">Abrir</a></td>
-    <td><sub>React · Vite · Tailwind CSS</sub></td>
+    <td>Casos de trabajo contados en español e inglés. <a href="https://portafolio-7b7f9.firebaseapp.com/">Abrir</a> <sub>React · Vite · Tailwind CSS</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/ico-gato.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-gato.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/App_Aniversario"><b>Anivermaru</b></a></td>
-    <td>Minijuegos con gatos, una casita y 422 cartas. <a href="https://renatolv.github.io/App_Aniversario/">Abrir</a></td>
-    <td><sub>Flutter · Firebase</sub></td>
+    <td>Minijuegos con gatos, una casita y 422 cartas. <a href="https://renatolv.github.io/App_Aniversario/">Abrir</a> <sub>Flutter · Firebase</sub></td>
   </tr>
   <tr>
-    <td><img src="assets/ico-pesa.png" width="28" alt=""></td>
+    <td width="58"><img src="assets/ico-pesa.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/GimnasioMB"><b>GymnasioMobil</b></a></td>
-    <td>Rutinas, récords y proteína desde la etiqueta. En diseño.</td>
-    <td><sub>React Native · Expo</sub></td>
+    <td>Rutinas, récords y proteína desde la etiqueta. En diseño. <sub>React Native · Expo</sub></td>
   </tr>
 </table>
 

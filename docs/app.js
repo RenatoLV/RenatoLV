@@ -39,7 +39,7 @@ function pintaPro(v){
  $$('[data-c]',v).forEach(b=>b.onclick=()=>{carpeta=b.dataset.c;pintaPro(v);$(`[data-c=${carpeta}]`,v).focus()});
  const L=$('.lista',v),y=L.scrollTop;L.textContent='';let g='';
  R.forEach(r=>{if(r.c!=g){g=r.c;const h=document.createElement('div');h.className='grupo';h.textContent=CARPETAS[g];L.append(h)}
-  const b=document.createElement('button');b.className='fila';b.dataset.r=r.id;b.setAttribute('aria-pressed',r.id==elegido);b.innerHTML=`<img src="${icono(r.i)}" alt=""><b>${r.n}</b><span>${r.q}</span>`;b.onclick=()=>{elegido=r.id;pintaPro(v);$(`[data-r="${r.id}"]`,v).focus({preventScroll:true})};b.ondblclick=()=>open(r.u||G+r.id,'_blank','noopener');L.append(b)});L.scrollTop=y}
+  const b=document.createElement('button');b.className='fila';b.dataset.r=r.id;b.setAttribute('aria-pressed',r.id==elegido);b.innerHTML=`<img src="${icono(r.i)}" alt=""><b>${r.n}</b><span>${r.q}</span>`;b.onclick=()=>{elegido=r.id;pintaPro(v);$(`[data-r="${r.id}"]`,v).focus({preventScroll:true});if(innerWidth<=640)$('.exp',v).scrollTop=0};b.ondblclick=()=>open(r.u||G+r.id,'_blank','noopener');L.append(b)});L.scrollTop=y}
 
 /* Reproductor: Spotify, más una melodía propia de 8 bits por disco */
 let ac,reloj,paso=0,act=2,son=false;const ESC=[0,3,5,7,10,12,15,17];

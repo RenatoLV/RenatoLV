@@ -8,7 +8,7 @@ html,body{height:100%;overflow:hidden;background:#3a6ea5}
 #fondo{position:fixed;inset:0;width:100%;height:100%}
 #iconos{position:fixed;left:6px;top:8px;bottom:40px;display:grid;grid-auto-flow:column;grid-template-rows:repeat(auto-fill,84px);gap:4px;align-content:start;pointer-events:none}#iconos .ico{pointer-events:auto}
 #ventanas>.v{position:fixed;max-width:calc(100vw - 8px);max-height:calc(100dvh - 42px);animation:abre .13s ease-out}@keyframes abre{from{transform:scale(.94);opacity:.3}}
-.v[hidden]{display:none}.v.max{left:0!important;top:0!important;width:100vw!important;height:calc(100dvh - 32px)!important;max-width:none;max-height:none;border-radius:0}
+.v[hidden]{display:none}#ventanas>.v.max{left:0!important;top:0!important;width:100vw!important;height:calc(100dvh - 32px)!important;max-width:none;max-height:none;border-radius:0}
 h2{font:700 20px "Trebuchet MS",Tahoma,sans-serif;margin:0 0 4px;color:#003399}p{margin:0 0 10px}
 
 /* menú inicio */
@@ -57,7 +57,7 @@ h2{font:700 20px "Trebuchet MS",Tahoma,sans-serif;margin:0 0 4px;color:#003399}p
 #arranque{position:fixed;inset:0;z-index:100001;background:#000;color:#fff;display:grid;place-content:center;gap:22px;text-align:center;border:0;width:100%;font:italic 700 44px "Trebuchet MS",Tahoma,sans-serif}#arranque sup{color:#ff8a2a;font-size:22px}#arranque div{width:170px;height:14px;margin:auto;border:1px solid #8a8a8a;border-radius:4px;padding:2px;overflow:hidden}#arranque i{display:block;width:44px;height:100%;background:repeating-linear-gradient(90deg,#5b7df5 0 11px,#000 11px 14px);animation:corre 1.1s linear infinite}@keyframes corre{from{transform:translateX(-48px)}to{transform:translateX(172px)}}
 #salva{position:fixed;inset:0;z-index:100000;background:#000;border:0;width:100%;height:100%;cursor:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-@media(max-width:640px){#tareas button span{display:none}#tareas button{flex:0 0 32px}.exp{grid-template-columns:1fr;overflow:auto}.lado{min-height:0;display:flex;flex-direction:column}.caja{margin-bottom:8px}.caja.car div{display:flex;gap:12px;flex-wrap:wrap}.lista{overflow:visible}.ico{width:78px}#teto{width:68px;height:100px}.carta{padding-right:36%}.carta h3{font-size:16px}.carta p{font-size:12px}.carta img{height:280px}}
+@media(max-width:640px){#tareas button span{display:none}#tareas button{flex:0 0 32px}.exp{display:block;overflow:auto}.lado{min-height:0;display:flex;flex-direction:column}.caja{margin-bottom:8px}.caja.car div{display:flex;gap:12px;flex-wrap:wrap}.lista{overflow:visible}.ico{width:78px}#teto{width:68px;height:100px}.carta{padding-right:36%}.carta h3{font-size:16px}.carta p{font-size:12px}.carta img{height:280px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style></head><body>
 <h1 class="sr">Renato Alvarez, Analista Programador</h1>
@@ -66,5 +66,5 @@ h2{font:700 20px "Trebuchet MS",Tahoma,sans-serif;margin:0 0 4px;color:#003399}p
 <img id="gato" src="gifs/gato.gif" alt="" hidden>
 <div id="menu" hidden></div><div id="ctx" role="menu" hidden></div>
 <footer id="barra"><button id="inicio" aria-expanded="false" aria-controls="menu"><img alt="">Inicio</button><nav id="tareas" aria-label="Ventanas abiertas"></nav><div id="bandeja"><span id="hora"></span></div></footer>
-<script src="discos.js?v=5"></script><script src="datos.js?v=1"></script><script src="app.js?v=1"></script>
+<script src="discos.js?v=5"></script><script src="datos.js?v=1"></script><script src="app.js?v=2"></script>
 </body></html>
