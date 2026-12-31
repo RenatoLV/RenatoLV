@@ -29,11 +29,6 @@ Vengo de Recursos Humanos en la Municipalidad de Coquimbo, donde automaticé con
     <td><a href="https://github.com/RenatoLV/ORGANIGRAMA-MUNICIPALIDAD-DE-COQUIMBO"><b>Organigrama municipal</b></a></td>
     <td>Convierte cinco informes de Word en un árbol navegable. <a href="https://orgama-react.firebaseapp.com/">Abrir</a> <sub>React · Tailwind CSS · Vite</sub></td>
   </tr>
-  <tr>
-    <td width="58"><img src="assets/ico-multa.png" width="32" alt=""></td>
-    <td><a href="https://github.com/RenatoLV/MultadoMunicipal"><b>Multado Municipal</b></a></td>
-    <td>Prototipo para actas, permisos y casos judiciales. <sub>JavaScript · Firebase</sub></td>
-  </tr>
   <tr><th colspan="3" align="left">Estudio</th></tr>
   <tr>
     <td width="58"><img src="assets/ico-grafico.png" width="32" alt=""></td>
@@ -54,6 +49,11 @@ Vengo de Recursos Humanos en la Municipalidad de Coquimbo, donde automaticé con
     <td width="58"><img src="assets/ico-naipe.png" width="32" alt=""></td>
     <td><a href="https://github.com/RenatoLV/Web-HTML-CSS-JAVASCRIPT"><b>Juegos web</b></a></td>
     <td>Cachipún, adivina el número y memorice. <sub>HTML · CSS · JavaScript</sub></td>
+  </tr>
+  <tr>
+    <td width="58"><img src="assets/ico-multa.png" width="32" alt=""></td>
+    <td><a href="https://github.com/RenatoLV/MultadoMunicipal"><b>Multado Municipal</b></a></td>
+    <td>Prototipo para actas, permisos y casos judiciales. <sub>JavaScript · Firebase</sub></td>
   </tr>
   <tr>
     <td width="58"><img src="assets/ico-nota.png" width="32" alt=""></td>
