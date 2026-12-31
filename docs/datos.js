@@ -17,4 +17,4 @@ const REPOS=[
 ];
 
 // Iconos: Betty's Graphics
-const icono=k=>(window.RUTA||'')+'iconos/'+k+(k=='kong'?'.png':'.gif');
+const icono=k=>(window.RUTA||'')+'iconos/'+k+(/kong|calc/.test(k)?'.png':'.gif');

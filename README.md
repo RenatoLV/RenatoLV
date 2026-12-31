@@ -85,7 +85,7 @@ Vengo de Recursos Humanos en la Municipalidad de Coquimbo, donde automaticé con
 
 <p align="center">
   <a href="https://portafolio-7b7f9.web.app/#demos"><img src="assets/xp-pagina.gif" width="100%" alt="Carpeta de cosas mías: Yosuke de Persona 4 en un canal amarillo, tres computadores votando, Korone dando las gracias, y Joker, Diddy y un gato corriendo"></a>
-  <a href="https://renatolv.github.io/RenatoLV/#kong"><img src="assets/xp-kong.gif" width="100%" alt="Kong, un juego de barriles, junto a una colección de GIF. Clic para jugar"></a>
+  <a href="https://renatolv.github.io/RenatoLV/#kong"><img src="assets/xp-kong.gif" width="100%" alt="Kong, un juego de cuatro pantallas, junto a un Paint que dibuja un gato. Clic para jugar"></a>
 </p>
 
 ## Herramientas
